@@ -1,0 +1,38 @@
+# Copy to config.yml and fill in your RPC and Discord webhook details.
+poll_interval: 15
+
+coins:
+  - name: Dogecoin
+    symbol: DOGE
+    enabled: true
+    rpc_url: http://127.0.0.1:22555
+    rpc_user: doge_rpc_user
+    rpc_password: CHANGE_ME
+    # Alternatively use cookie authentication:
+    # rpc_cookie: /home/user/.dogecoin/.cookie
+    webhook: https://discord.com/api/webhooks/REPLACE_ME
+    block_explorer: https://blockchair.com/dogecoin/block
+    announce_startup_tip: false
+    announce_reorg: false
+    max_catchup_blocks: 5
+
+  - name: Litecoin
+    symbol: LTC
+    enabled: false
+    rpc_url: http://127.0.0.1:9332
+    rpc_user: ltc_rpc_user
+    rpc_password: CHANGE_ME
+    webhook: https://discord.com/api/webhooks/REPLACE_ME
+    block_explorer: https://blockchair.com/litecoin/block
+    max_catchup_blocks: 5
+
+  # Add your own coin node below. RPC port and explorer URL are coin-specific.
+  - name: Dingo
+    symbol: DINGO
+    enabled: false
+    rpc_url: http://127.0.0.1:9998
+    rpc_user: dingo_rpc_user
+    rpc_password: CHANGE_ME
+    webhook: https://discord.com/api/webhooks/REPLACE_ME
+    block_explorer: ""
+    max_catchup_blocks: 5

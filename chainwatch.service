@@ -1,0 +1,16 @@
+[Unit]
+Description=ChainWatch Discord Blockchain Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=YOUR_LINUX_USER
+WorkingDirectory=/opt/chainwatch-discord
+ExecStart=/opt/chainwatch-discord/.venv/bin/python /opt/chainwatch-discord/chainwatch.py
+Restart=always
+RestartSec=5
+Environment=CHAINWATCH_CONFIG=/opt/chainwatch-discord/config.yml
+
+[Install]
+WantedBy=multi-user.target
